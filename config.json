@@ -1,0 +1,16 @@
+{
+  "pack_name": "trpg-mc",
+  "author": "Dahesor",
+  "description": "TRPG_VOICE_IN_MC",
+  "version": "1.0.0",
+  "base_path": ".",
+  "main_module": "main",
+  "file_mode": false,
+  "version_modules": {
+    "version_add_1": {
+      "version": "1.21.11",
+      "strict": false,
+      "target": "main"
+    }
+  }
+}
