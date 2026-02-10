@@ -1,0 +1,1 @@
+execute in trpgmc:lobby run scoreboard players set #correct_load data 1

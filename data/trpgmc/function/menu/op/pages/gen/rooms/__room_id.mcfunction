@@ -1,0 +1,2 @@
+$data modify storage dialog: dialog.dialog.body[-1].contents[-1].click_event.command set value "/trigger target_room set $(id)"
+$data modify storage dialog: dialog.dialog.body[-1].contents[-1].extra[-1].click_event.command set value "/execute if score @s player_state matches -1 run function trpgmc:room/del {id:$(id)}"

@@ -1,0 +1,1 @@
+$data modify storage trpgmc:main text[3].click_event.command set value "/trigger port set $(id)"

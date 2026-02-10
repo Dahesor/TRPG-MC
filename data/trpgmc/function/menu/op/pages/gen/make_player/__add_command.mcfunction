@@ -1,0 +1,1 @@
+$data modify storage trpgmc:main text[-1][2].click_event.command set value '/function trpgmc:menu/op/actions/__make_player {name:"$(name)"}'

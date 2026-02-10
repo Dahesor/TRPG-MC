@@ -1,0 +1,12 @@
+{
+  "pack": {
+    "description": "TRPG_IN_MC",
+    "min_format": [60,1],
+    "max_format": 94,
+    "pack_format": 60,
+    "supported_formats": {
+      "min_inclusive": 60,
+      "max_inclusive": 94
+    }
+  }
+}

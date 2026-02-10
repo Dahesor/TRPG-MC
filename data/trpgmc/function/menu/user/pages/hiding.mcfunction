@@ -1,0 +1,1 @@
+dialog show @s {type:"notice",title:"隐藏中",can_close_with_escape:false,pause:false,after_action:"none",action:{label:""},body:[{type:"plain_message","contents":["嘘！"]},{type:"plain_message","contents":["\n\n"]},{type:"plain_message","contents":{text:"👁",color:"red"}}]}

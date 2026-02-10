@@ -1,0 +1,1 @@
+execute at @s run playsound block.note_block.harp ui @s ~ ~ ~ 1 1 1

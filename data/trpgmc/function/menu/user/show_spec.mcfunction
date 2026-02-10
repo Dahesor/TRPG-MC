@@ -1,0 +1,1 @@
+$dialog show @a[tag=__in_this_room] $(dialog)

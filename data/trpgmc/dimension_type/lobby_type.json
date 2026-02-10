@@ -1,0 +1,29 @@
+{
+    "ambient_light": 0,
+    "coordinate_scale": 1,
+    "has_ceiling": false,
+    "has_skylight": false,
+    "height": 64,
+    "logical_height": 64,
+    "min_y": 0,
+    "infiniburn": "#minecraft:infiniburn_overworld",
+    "monster_spawn_block_light_limit": 0,
+    "monster_spawn_light_level": 0,
+    "cardinal_light": "default",
+    "has_fixed_time": true,
+    "skybox": "overworld",
+    "attributes": {
+        "audio/background_music": {},
+        "audio/ambient_sounds": {},
+        "audio/music_volume": 0,
+        "gameplay/can_start_raid": false,
+        "visual/fog_color": 0,
+        "visual/fog_start_distance": -100,
+        "visual/fog_end_distance": 0,
+        "visual/sky_color": 0,
+        "visual/sky_fog_end_distance": 0,
+        "visual/sky_light_color": 0,
+        "visual/sky_light_factor": 0,
+        "gameplay/sky_light_level": 15
+    }
+}

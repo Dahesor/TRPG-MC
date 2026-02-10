@@ -1,0 +1,22 @@
+{
+    "condition": "any_of",
+    "terms": [
+        {
+            "condition": "entity_scores",
+            "entity": "this",
+            "scores": {
+                "player_state": {
+                    "min": 1,
+                    "max": 10
+                }
+            }
+        },
+        {
+            "condition": "entity_scores",
+            "entity": "this",
+            "scores": {
+                "screen": 100
+            }
+        }
+    ]
+}

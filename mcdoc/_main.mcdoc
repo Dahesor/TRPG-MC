@@ -1,0 +1,38 @@
+use ::java::util::text::Text
+use ::dialog::DialogMix
+
+dispatch minecraft:storage["trpgmc:main"] to struct{
+    pos_to: struct{
+        func?: #[id=function] string,
+        id?: int
+    },
+    Rooms?: [Room],
+    free_rooms?: [int],
+    list_view?: [list_view],
+    proc_view?: [list_view],
+    text?: Text,
+    loading?: [int],
+    pl?: struct{
+        normal?: Text,
+        hidden?: Text,
+        kp?: Text,
+    }
+}
+
+dispatch minecraft:storage["dialog:"] to struct{
+    dialog?: struct{
+        dialog?: DialogMix,
+    }
+}
+
+struct Room {
+    init?: boolean,
+    id?: int,
+    display?: Text,
+    hash_tag?: [string @ 1],
+}
+
+struct list_view{
+    id?: int,
+    display?: Text
+}

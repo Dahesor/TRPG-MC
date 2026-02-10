@@ -1,0 +1,1 @@
+execute positioned ~-2 ~-1 ~-2 run place template trpgmc:room ~ ~ ~
